@@ -2060,7 +2060,7 @@ async function bbDruckVoll(objs, st){
     .bb-dr-ueb .bb-ueb-titel{font-weight:bold;color:#1e3a5f;margin-bottom:2px} .bb-dr-ueb tr.sum td{font-weight:bold;border-top:1.5px solid #1e3a5f}
     @media screen{html,body{background:#fff}}
   </style>`;
-  const doc = `<!doctype html><html lang="de"><head><meta charset="utf-8"><title>${gwEsc(document.title)}</title>${stile}${extra}</head><body>${teile.join("")}</body></html>`;
+  const doc = `<!doctype html><html lang=de><head><meta charset="utf-8"><title>${gwEsc(document.title)}</title>${stile}${extra}</head><body>${teile.join("")}</body></html>`;
   st.textContent = "Ausdruck wird vorbereitet …";
   document.getElementById("bbDruckRahmen")?.remove();
   const f = document.createElement("iframe");
